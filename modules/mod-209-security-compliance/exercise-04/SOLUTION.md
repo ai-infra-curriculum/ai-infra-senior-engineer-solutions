@@ -335,7 +335,7 @@ Primary (official standards and project documentation):
 - NIST AI 600-1 — Generative AI Profile —
   <https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf>
 - NIST SP 800-207 — Zero Trust Architecture —
-  <https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf>
+  <http://web.archive.org/web/20261224040417/https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf>
 - OWASP Machine Learning Security Top 10 —
   <https://owasp.org/www-project-machine-learning-security-top-10/>
 - MITRE ATLAS — Matrices —
